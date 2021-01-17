@@ -9,5 +9,7 @@ Activate I2C
 
 ![Pi config Interface](Images/PI config interface.png)
 
+![Pi config Interface](Chickenfarm/Images/PI config interface.png)
+
 got to point: 5 Interfacing Options and enable I2C Interface
 Click OK and after Finish.
