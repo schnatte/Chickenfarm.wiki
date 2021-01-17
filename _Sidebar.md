@@ -1,0 +1,1 @@
+This is the sidebar for the Chickenfarm wiki
