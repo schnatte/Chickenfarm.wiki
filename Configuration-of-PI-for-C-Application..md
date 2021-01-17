@@ -2,10 +2,11 @@ The main interface control for the IO will be done over the wiringPI library.
 Install WiringPI
 goto Gordons website: [http://wiringpi.com/download-and-install/](http://wiringpi.com/download-and-install/)
 
-Activate I2C/
+Activate I2C
+
 `sudo raspi-config`
 
-![Pi config Interface](https://github.com/schnatte/Chickenfarm.wiki.git/_images/PIconfiginterface.png)
+![Pi config Interface](https://github.com/schnatte/Chickenfarm.wiki/_images/PIconfiginterface.png)
 
 ![Pi config Interface](Images/PIconfiginterface.png)
 
