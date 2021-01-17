@@ -5,7 +5,9 @@ goto Gordons website: [http://wiringpi.com/download-and-install/](http://wiringp
 Activate I2C
 `sudo raspi-config`
 
-![Image](Chickenfarm.wiki/_images/PI config interface.png)
+![Pi config Interface](_images/PI config interface.png)
+
+![Pi config Interface](Images/PI config interface.png)
 
 got to point: 5 Interfacing Options and enable I2C Interface
 Click OK and after Finish.
