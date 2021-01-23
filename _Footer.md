@@ -1,1 +1,1 @@
-This is the footer of the Chickenfarm wiki
+This is the footer of the Chickenfarm wiki. 
