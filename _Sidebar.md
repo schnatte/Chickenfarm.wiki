@@ -4,7 +4,7 @@ In the wiki there is a collection of tips for maintaining the system and how the
 
 #Table of Contents
 
-[[ Home | Home ]]
-[[ Installations | Installations ]]
-[[ Shutdown | Shutdown ]]
-[[ Update Program | Update C files ]]
+>[[ Home | Home ]]
+>[[ Installations | Installations ]]
+>[[ Shutdown | Shutdown ]]
+>[[ Update Program | Update C files ]]
