@@ -1,15 +1,13 @@
-Installations
-
-##### Table of Contents  
-[Apache Server](#Apache Server)  
+### Table of Contents  
+[ApacheServer](#ApacheServer)  
 [PHP](#PHP)  
-[PI Control](#PI Control)
+[PIControl](#PIControl)
 [WiringPI](#WiringPI)  
 [NTP](#NTP)  
 [FTP](#FTP)
-[VNC](#VNC) 
-
-#Apache Server
+[VNC](#VNC)
+***
+#ApacheServer
 With the following command Apache will be installed:
 
 `sudo apt-get install apache2dd`
